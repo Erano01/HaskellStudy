@@ -1,0 +1,55 @@
+cabal-version: 3.0
+name:          introduction-to-haskell
+version:       0.1.0.0
+synopsis:      Introduction to Haskell programming concepts
+description:   
+    This package covers the fundamentals of Haskell programming,
+    including syntax, basic types, functions, and core concepts.
+license:       MIT
+author:        HaskellStudy Team
+maintainer:    haskellstudy@example.com
+category:      Education
+build-type:    Simple
+
+common warnings
+    ghc-options: 
+        -Wall
+        -Wcompat
+        -Widentities
+        -Wincomplete-record-updates
+        -Wincomplete-uni-patterns
+        -Wmissing-export-lists
+        -Wmissing-home-modules
+        -Wpartial-fields
+        -Wredundant-constraints
+
+library
+    import:           warnings
+    exposed-modules:  
+        IntroductionToHaskell.Basics
+    build-depends:    
+        base >=4.16 && <5,
+        containers >=0.6,
+        text >=1.2
+    hs-source-dirs:   src
+    default-language: GHC2021
+
+executable intro-examples
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    
+        base,
+        introduction-to-haskell
+    hs-source-dirs:   app
+    default-language: GHC2021
+
+test-suite intro-test
+    import:           warnings
+    default-language: GHC2021
+    type:             exitcode-stdio-1.0
+    hs-source-dirs:   test
+    main-is:          Spec.hs
+    build-depends:    
+        base,
+        introduction-to-haskell,
+        hspec >=2.0

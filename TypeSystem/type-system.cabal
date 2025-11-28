@@ -1,0 +1,19 @@
+cabal-version: 3.0
+name:          haskell-type-system
+version:       0.1.0.0
+synopsis:      Advanced type system features in Haskell
+description:   GADTs, type families, kind system, and more
+license:       MIT
+author:        HaskellStudy Team
+category:      Type System
+build-type:    Simple
+
+library
+    exposed-modules:  
+        TypeSystem.Advanced
+        TypeSystem.GADTs
+        TypeSystem.TypeFamilies
+    build-depends:    
+        base >=4.16 && <5
+    hs-source-dirs:   src
+    default-language: GHC2021

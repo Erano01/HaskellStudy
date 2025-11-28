@@ -1,0 +1,19 @@
+cabal-version: 3.0
+name:          haskell-data-structures
+version:       0.1.0.0
+synopsis:      Data structures and algorithms in Haskell
+description:   Implementation of common data structures
+license:       MIT
+author:        HaskellStudy Team
+category:      Data Structures
+build-type:    Simple
+
+library
+    exposed-modules:  
+        DataStructures.Lists
+        DataStructures.Trees
+        DataStructures.Graphs
+    build-depends:    
+        base >=4.16 && <5
+    hs-source-dirs:   src
+    default-language: GHC2021

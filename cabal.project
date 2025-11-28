@@ -1,0 +1,37 @@
+-- HaskellStudy Multi-Module Project
+-- Ana cabal proje dosyası
+
+packages:
+  ./IntroductionToHaskell
+  ./Concurrency
+  ./DataStructures
+  ./FunctionalProgramming
+  ./Monads
+  ./TypeSystem
+  ./Testing
+  ./Performance
+
+-- Ortak ayarlar
+package *
+  documentation: True
+  tests: True
+  benchmarks: True
+
+-- Geliştirme modunda optimizasyon kapalı
+package *
+  optimization: False
+
+-- GHC seçenekleri
+package *
+  ghc-options:
+    -Wall
+    -Wcompat
+    -Widentities
+    -Wincomplete-record-updates
+    -Wincomplete-uni-patterns
+    -Wmissing-export-lists
+    -Wmissing-home-modules
+    -Wpartial-fields
+    -Wredundant-constraints
+
+allow-newer: all

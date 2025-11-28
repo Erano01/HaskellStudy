@@ -1,0 +1,21 @@
+cabal-version: 3.0
+name:          haskell-testing
+version:       0.1.0.0
+synopsis:      Testing techniques in Haskell
+description:   Unit testing, property-based testing, and benchmarking
+license:       MIT
+author:        HaskellStudy Team
+category:      Testing
+build-type:    Simple
+
+library
+    exposed-modules:  
+        Testing.Unit
+        Testing.Property
+        Testing.Benchmarking
+    build-depends:    
+        base >=4.16 && <5,
+        hspec >=2.0,
+        QuickCheck >=2.14
+    hs-source-dirs:   src
+    default-language: GHC2021

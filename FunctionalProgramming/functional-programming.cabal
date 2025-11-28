@@ -1,0 +1,19 @@
+cabal-version: 3.0
+name:          haskell-functional-programming
+version:       0.1.0.0
+synopsis:      Functional programming concepts in Haskell
+description:   Higher-order functions, functors, applicatives
+license:       MIT
+author:        HaskellStudy Team
+category:      Functional Programming
+build-type:    Simple
+
+library
+    exposed-modules:  
+        FunctionalProgramming.HigherOrder
+        FunctionalProgramming.Functors
+        FunctionalProgramming.Applicatives
+    build-depends:    
+        base >=4.16 && <5
+    hs-source-dirs:   src
+    default-language: GHC2021
